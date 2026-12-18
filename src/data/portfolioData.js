@@ -203,7 +203,7 @@ export const projects = [
       "Railway",
     ],
     links: {
-      github: "https://github.com/siva-k-007/projects",
+      github: "https://github.com/siva-k-007/FoddieGo",
       demo: "https://foddiego-production.up.railway.app",
     },
     isFlagship: true,
