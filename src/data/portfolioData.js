@@ -186,23 +186,27 @@ export const projects = [
     id: "project-one",
     number: "01",
     badge: "🚀 Flagship Project",
-    title: "Full Stack Web Application",
+    title: "FoodieGo – Full Stack Web Application",
     description:
-      "An end-to-end full stack web application featuring responsive user interfaces, structured RESTful workflows, and reliable database operations.",
-    techTags: ["Java", "MySQL", "JavaScript", "Tailwind CSS"],
-    links: { github: "https://github.com/siva-k-007/projects", demo: "" },
+      "An end-to-end food ordering web application where users can browse restaurants and dishes, search and sort by rating, manage a cart, register and log in, and track orders, addresses and notifications. Deployed live on Railway.",
+    techTags: [
+      "Java",
+      "Servlets",
+      "JSP",
+      "JDBC",
+      "MySQL",
+      "HTML",
+      "CSS",
+      "Bootstrap 5",
+      "JavaScript",
+      "AJAX",
+      "Railway",
+    ],
+    links: {
+      github: "https://github.com/siva-k-007/projects",
+      demo: "https://foddiego-production.up.railway.app",
+    },
     isFlagship: true,
-  },
-  {
-    id: "project-two",
-    number: "02",
-    badge: null,
-    title: "Developer Portfolio Website",
-    description:
-      "A high-performance modern developer portfolio showcasing full-stack capabilities with responsive styling and fluid animations.",
-    techTags: ["React", "Tailwind CSS", "Vite", "Framer Motion"],
-    links: { github: "https://github.com/siva-k-007/projects", demo: "" },
-    isFlagship: false,
   },
 ];
 
