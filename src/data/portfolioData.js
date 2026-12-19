@@ -185,6 +185,20 @@ export const projects = [
   {
     id: "project-one",
     number: "01",
+    badge: null,
+    title: "Developer Portfolio Website",
+    description:
+      "A high-performance modern developer portfolio showcasing full-stack capabilities with responsive styling and fluid animations.",
+    techTags: ["React", "Tailwind CSS", "Vite", "Framer Motion"],
+    links: {
+      github: "https://github.com/siva-k-007/Siva-Portfolio",
+      demo: "https://siva-portfolio-ecru-nine.vercel.app/",
+    },
+    isFlagship: false,
+  },
+  {
+    id: "project-two",
+    number: "02",
     badge: "🚀 Flagship Project",
     title: "FoodieGo – Full Stack Web Application",
     description:
